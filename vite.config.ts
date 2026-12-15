@@ -5,7 +5,7 @@ import { fileURLToPath, URL } from "node:url";
 
 export default defineConfig({
   // Keep this path for the GitHub Pages project site and local testing.
-  base: "/Pottoda-sBirthdaySurprise/",,
+  base: "/Pottoda-sBirthdaySurprise/",
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),
